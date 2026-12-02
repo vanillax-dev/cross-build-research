@@ -1,0 +1,8 @@
+# Git hooks run under sh; CRLF line endings break them.
+.githooks/* text eol=lf
+
+# Binary files: never convert line endings or diff as text.
+*.png binary
+*.cat binary
+*.dat binary
+*.zip binary
