@@ -6,3 +6,7 @@
 *.cat binary
 *.dat binary
 *.zip binary
+
+# Mod files keep LF on checkout: the release stager checks the exact bytes tested in game.
+*.xml text eol=lf
+*.md text eol=lf
