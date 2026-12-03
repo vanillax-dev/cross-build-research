@@ -9,8 +9,8 @@ prerequisites stay as they are.
 
 **Install:** subscribe on the
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827357565). Without
-Steam, download the zip from
-[GitHub Releases](https://github.com/vanillax-dev/cross-build-research/releases/latest) and
+Steam, download
+[cross_build_research.zip](https://github.com/vanillax-dev/cross-build-research/releases/latest/download/cross_build_research.zip) and
 extract it into the X4 `extensions` folder, so that you get
 `extensions/cross_build_research/content.xml`. Use one or the other, not both.
 
