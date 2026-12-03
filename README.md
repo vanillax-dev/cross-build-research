@@ -1,53 +1,41 @@
 # Cross-Build: Terran Research
 
-An X4: Foundations mod. Pay for HQ research in Terran materials.
+An X4: Foundations mod. Pay for HQ research in Terran materials: every research item that costs
+Commonwealth wares asks for computronic substrate, metallic microlattice and silicon carbide
+instead, at the same value. Energy cells, medical supplies, nividium, research time and
+prerequisites stay as they are.
 
-Every research item whose cost uses Commonwealth-only wares asks for computronic substrate,
-silicon carbide and metallic microlattice instead, at the same value at average prices. For
-example, Dock Module Hack costs 23 computronic substrate, 49 silicon carbide and 2,500 energy
-cells instead of 125 claytronics, 150 smartchips and 2,500 energy cells.
+## How to use it
 
-- Energy cells, medical supplies and nividium stay as they are.
-- Research time, prerequisites and free research are unchanged.
-- Disable the mod to go back to vanilla costs. Research you have already finished stays finished.
-
-**GalaxyTrader MK3:** also converts GalaxyTrader's three Trade Consortium research items when
-GalaxyTrader is installed. Without GalaxyTrader, nothing changes and nothing is logged.
-
-Made to be combined with
-[Cross-Build: Terran and Commonwealth](https://steamcommunity.com/sharedfiles/filedetails/?id=3824234576),
-but does not need it.
-
-## Requirements
-
-- X4: Foundations 9.00 or later
-- Cradle of Humanity DLC
-
-## Install
-
-**Steam:** subscribe on the
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827357565).
-
-**Without Steam:** download the zip from
+**Install:** subscribe on the
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827357565). Without
+Steam, download the zip from
 [GitHub Releases](https://github.com/vanillax-dev/cross-build-research/releases/latest) and
 extract it into the X4 `extensions` folder, so that you get
 `extensions/cross_build_research/content.xml`. Use one or the other, not both.
 
-Then start X4 and check that "Cross-Build: Terran Research" is enabled under Settings >
-Extensions.
+Switch it on or off in the Extensions menu before loading a save. Nothing else to set up.
 
-## Vanilla X
+## Requirements
 
-Cross-Build: Terran Research is part of [Vanilla X](https://vanillax.dev/), a collection of
-X4: Foundations mods. Questions and bug reports:
-[Vanilla X Discord](https://discord.gg/xQAZjBNrJg).
+- **Required:** X4: Foundations 9.00 or later and Cradle of Humanity.
 
-## Credits
+## Good to know
 
-Made by GamingShane (Vanilla X).
+- Applies to every start while enabled, not only Terran starts.
+- Safe for existing saves. Finished research stays finished. Research waiting for wares asks for
+  the new wares after a restart, and for the vanilla ones again if you switch the mod off.
+- Also converts [GalaxyTrader MK3](https://vanillax.dev/galaxy-trader/)'s Trade Consortium
+  research when GalaxyTrader is installed.
+- Works with or without
+  [Cross-Build: Terran and Commonwealth](https://github.com/vanillax-dev/cross-build), which lets
+  you build ships, equipment and modules from either economy.
+- Xenon Special Equipment now needs a large stack of metallic microlattice (9,370).
 
-## License
+## Part of Vanilla X
 
-MIT; see [LICENSE](LICENSE).
+- [Documentation on vanillax.dev](https://vanillax.dev/cross-build/terran-research/)
+- [Vanilla X Discord](https://discord.gg/xQAZjBNrJg) for questions and bug reports
+- Made by GamingShane. MIT licence, see [LICENSE](LICENSE).
 
-Developed with AI assistance.
+Parts of this mod are developed with AI assistance.
