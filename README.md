@@ -25,9 +25,22 @@ but does not need it.
 
 ## Install
 
-Subscribe on the
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827357565), then
-start X4 and check that "Cross-Build: Terran Research" is enabled under Settings > Extensions.
+**Steam:** subscribe on the
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827357565).
+
+**Without Steam:** download the zip from
+[GitHub Releases](https://github.com/vanillax-dev/cross-build-research/releases/latest) and
+extract it into the X4 `extensions` folder, so that you get
+`extensions/cross_build_research/content.xml`. Use one or the other, not both.
+
+Then start X4 and check that "Cross-Build: Terran Research" is enabled under Settings >
+Extensions.
+
+## Vanilla X
+
+Cross-Build: Terran Research is part of [Vanilla X](https://vanillax.dev/), a collection of
+X4: Foundations mods. Questions and bug reports:
+[Vanilla X Discord](https://discord.gg/xQAZjBNrJg).
 
 ## Credits
 
