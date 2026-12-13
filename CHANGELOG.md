@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.2 (unreleased)
+## 1.0.2 (2026-12-13)
 - The GitHub download now works without Steam.
 - GalaxyTrader MK3's Trade Consortium research is converted with both GT copies: the Steam Workshop one (from GT
   1.0.7) and the GitHub one.
